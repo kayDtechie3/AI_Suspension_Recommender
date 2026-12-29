@@ -1,0 +1,28 @@
+{
+  "_metadata": {
+    "description": "Configurable allergen synonym and class dictionary for development and testing.",
+    "verification_status": "DEMO — MUST BE REVIEWED BY QUALIFIED PHARMACIST BEFORE CLINICAL USE"
+  },
+  "synonyms": {
+    "penicillin": ["amoxicillin", "ampicillin", "beta-lactam", "benzylpenicillin", "penicillin v"],
+    "beta-lactam": ["penicillin", "amoxicillin", "ampicillin", "cephalexin"],
+    "nsaid": ["ibuprofen", "naproxen", "diclofenac", "aspirin", "salicylate"],
+    "aspirin": ["acetylsalicylic acid", "salicylate", "nsaid"],
+    "paracetamol": ["acetaminophen", "apap"],
+    "acetaminophen": ["paracetamol", "apap"],
+    "sulfa": ["sulfonamide", "sulfamethoxazole", "co-trimoxazole"],
+    "paraben": ["methylparaben", "propylparaben", "ethylparaben", "sodium methylparaben"],
+    "benzoate": ["sodium benzoate", "benzoic acid"],
+    "sucrose": ["sugar", "glucose"],
+    "aspartame": ["phenylalanine source"]
+  },
+  "classes": {
+    "penicillin": "beta-lactam antibiotic",
+    "amoxicillin": "beta-lactam antibiotic",
+    "ibuprofen": "nsaid",
+    "paraben": "paraben preservative",
+    "methylparaben": "paraben preservative",
+    "propylparaben": "paraben preservative",
+    "sodium benzoate": "benzoate preservative"
+  }
+}

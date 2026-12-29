@@ -1,0 +1,7 @@
+patient_code,display_name_or_pseudonym,date_of_birth,sex,weight_kg,allergy_assessment_status,allergies,conditions,current_medications,consent_recorded,scenario_note
+DEMO-PAT-001,Synth-Alpha (Child A),2020-05-12,Female,18.5,NONE_VERIFIED,,,cetirizine,true,Scenario 1: Verified no documented allergies
+DEMO-PAT-002,Synth-Beta (Child B),2019-09-03,Male,21.0,DOCUMENTED,penicillin:API:severe;sodium benzoate:EXCIPIENT:moderate,,salbutamol,true,Scenario 2: Documented API and excipient allergies
+DEMO-PAT-003,Synth-Gamma (Adult C),1968-02-20,Male,78.0,NONE_VERIFIED,,hypertension;atrial fibrillation,warfarin;lisinopril;atorvastatin,true,Scenario 3: Multiple current medications for interaction screening
+DEMO-PAT-004,Synth-Delta (Adult D),1975-11-14,Female,64.0,NONE_VERIFIED,,active peptic ulcer;severe hepatic impairment,,true,Scenario 4: Relevant absolute contraindications
+DEMO-PAT-005,Synth-Epsilon (Unknown E),2016-07-08,Male,,UNKNOWN,,,amoxicillin,false,Scenario 5: Missing weight and unknown allergy assessment status
+DEMO-PAT-006,Synth-Zeta (Adult F),1989-03-30,Female,60.0,DOCUMENTED,methylparaben:EXCIPIENT:moderate,asthma,,true,Additional excipient synonym test case (paraben group)
